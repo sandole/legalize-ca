@@ -1,0 +1,58 @@
+---
+title: Clarity Act
+title_fr: Loi de clarification
+id: C-31.8
+type: Act
+citation: S.C. 2000, c. 26
+current_to_date: 2025-07-24
+last_amended_date: 2002-12-31
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/acts/C-31.8/"
+---
+
+# Clarity Act
+
+*An Act to give effect to the requirement for clarity as set out in the opinion of the Supreme Court of Canada in the Quebec Secession Reference*
+
+**S.C. 2000, c. 26**
+
+#### 1 — House of Commons to consider question
+
+**1(1)** The House of Commons shall, within thirty days after the government of a province tables in its legislative assembly or otherwise officially releases the question that it intends to submit to its voters in a referendum relating to the proposed secession of the province from Canada, consider the question and, by resolution, set out its determination on whether the question is clear.
+
+**1(2)** Where the thirty days referred to in subsection (1) occur, in whole or in part, during a general election of members to serve in the House of Commons, the thirty days shall be extended by an additional forty days.
+
+**1(3)** In considering the clarity of a referendum question, the House of Commons shall consider whether the question would result in a clear expression of the will of the population of a province on whether the province should cease to be part of Canada and become an independent state.
+
+**1(4)** For the purpose of subsection (3), a clear expression of the will of the population of a province that the province cease to be part of Canada could not result from
+
+- (a) a referendum question that merely focuses on a mandate to negotiate without soliciting a direct expression of the will of the population of that province on whether the province should cease to be part of Canada; or
+
+- (b) a referendum question that envisages other possibilities in addition to the secession of the province from Canada, such as economic or political arrangements with Canada, that obscure a direct expression of the will of the population of that province on whether the province should cease to be part of Canada.
+
+**1(5)** In considering the clarity of a referendum question, the House of Commons shall take into account the views of all political parties represented in the legislative assembly of the province whose government is proposing the referendum on secession, any formal statements or resolutions by the government or legislative assembly of any province or territory of Canada, any formal statements or resolutions by the Senate, any formal statements or resolutions by the representatives of the Aboriginal peoples of Canada, especially those in the province whose government is proposing the referendum on secession, and any other views it considers to be relevant.
+
+**1(6)** The Government of Canada shall not enter into negotiations on the terms on which a province might cease to be part of Canada if the House of Commons determines, pursuant to this section, that a referendum question is not clear and, for that reason, would not result in a clear expression of the will of the population of that province on whether the province should cease to be part of Canada.
+
+#### 2 — House of Commons to consider whether there is a clear will to secede
+
+**2(1)** Where the government of a province, following a referendum relating to the secession of the province from Canada, seeks to enter into negotiations on the terms on which that province might cease to be part of Canada, the House of Commons shall, except where it has determined pursuant to section 1 that a referendum question is not clear, consider and, by resolution, set out its determination on whether, in the circumstances, there has been a clear expression of a will by a clear majority of the population of that province that the province cease to be part of Canada.
+
+**2(2)** In considering whether there has been a clear expression of a will by a clear majority of the population of a province that the province cease to be part of Canada, the House of Commons shall take into account
+
+- (a) the size of the majority of valid votes cast in favour of the secessionist option;
+
+- (b) the percentage of eligible voters voting in the referendum; and
+
+- (c) any other matters or circumstances it considers to be relevant.
+
+**2(3)** In considering whether there has been a clear expression of a will by a clear majority of the population of a province that the province cease to be part of Canada, the House of Commons shall take into account the views of all political parties represented in the legislative assembly of the province whose government proposed the referendum on secession, any formal statements or resolutions by the government or legislative assembly of any province or territory of Canada, any formal statements or resolutions by the Senate, any formal statements or resolutions by the representatives of the Aboriginal peoples of Canada, especially those in the province whose government proposed the referendum on secession, and any other views it considers to be relevant.
+
+**2(4)** The Government of Canada shall not enter into negotiations on the terms on which a province might cease to be part of Canada unless the House of Commons determines, pursuant to this section, that there has been a clear expression of a will by a clear majority of the population of that province that the province cease to be part of Canada.
+
+#### 3 — Constitutional amendments
+
+**3(1)** It is recognized that there is no right under the Constitution of Canada to effect the secession of a province from Canada unilaterally and that, therefore, an amendment to the Constitution of Canada would be required for any province to secede from Canada, which in turn would require negotiations involving at least the governments of all of the provinces and the Government of Canada.
+
+**3(2)** No Minister of the Crown shall propose a constitutional amendment to effect the secession of a province from Canada unless the Government of Canada has addressed, in its negotiations, the terms of secession that are relevant in the circumstances, including the division of assets and liabilities, any changes to the borders of the province, the rights, interests and territorial claims of the Aboriginal peoples of Canada, and the protection of minority rights.
+
