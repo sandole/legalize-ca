@@ -1,0 +1,59 @@
+---
+title: Australia Tariff and New Zealand Tariff Rules of Origin Regulations
+title_fr: Règlement sur les règles d’origine (tarif de l’Australie et tarif de la Nouvelle-Zélande)
+id: SOR/98-35
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2006-03-22
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/98-35/"
+enabling_authority: CUSTOMS TARIFF
+---
+
+# Australia Tariff and New Zealand Tariff Rules of Origin Regulations
+
+## Origin of Goods
+
+#### 1
+
+**1(1)** Goods originate in Australia if not less than 50 per cent of the cost of production of the goods is incurred by the industry of Australia or Canada or both and the goods were finished in Australia in the form in which they are imported into Canada.
+
+**1(2)** Goods originate in New Zealand if not less than 50 per cent of the cost of production of the goods was produced by the industry of New Zealand or Canada or both and the goods were finished in New Zealand in the form in which they are imported into Canada.
+
+#### 2
+
+In calculating the cost of production for the purposes of section 1, the following shall not be included:
+
+- (a) the cost of outside packing and expenses related to outside packing, required for the transportation of the goods, not including packing in which the goods are ordinarily sold for consumption;
+
+- (b) gross profit of the manufacturer or exporter and the profit or remuneration of any trader, broker or other person dealing in the goods in their finished manufactured condition;
+
+- (c) royalties;
+
+- (d) customs or excise duty or tax paid or payable on imported materials;
+
+- (e) carriage, insurance and other charges from the place of production or manufacture in the country of origin to the port of shipment; and
+
+- (f) any other costs or charges incurred or to be incurred subsequent to the completion of the manufacture of the goods.
+
+## Direct Shipment
+
+#### 3
+
+**3(1)** Goods are entitled to the Australia Tariff only if the goods are shipped directly to Canada, with or without transhipment, from Australia.
+
+**3(2)** Goods are entitled to the New Zealand Tariff only if the goods are shipped directly to Canada, with or without transhipment, from New Zealand.
+
+## Repeal
+
+#### 4
+
+[Repeal]
+
+## Coming into Force
+
+#### 5
+
+These Regulations come into force on January 1, 1998.
+
