@@ -1,0 +1,59 @@
+---
+title: Borrowing (Property and Casualty Companies and Marine Companies) Regulations
+title_fr: Règlement sur les emprunts des sociétés d’assurances multirisques et des sociétés d’assurance maritime
+id: SOR/92-281
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2010-01-01
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/92-281/"
+enabling_authority: INSURANCE COMPANIES ACT
+---
+
+# Borrowing (Property and Casualty Companies and Marine Companies) Regulations
+
+#### 1
+
+[Repealed, SOR/2009-296, s. 5]
+
+## Interpretation
+
+#### 2
+
+In these Regulations, **Act** means the Insurance Companies Act. (Loi)
+
+## Prescribed Subsidiaries
+
+#### 3
+
+For the purposes of section 476 of the Act, a prescribed subsidiary of a property and casualty company or a marine company is any subsidiary of the company other than a subsidiary that is a financial institution that is not engaged in the insuring of property and casualty risks in the case of a property and casualty company or in the insuring of marine risks in the case of a marine company.
+
+## Debt Obligation
+
+#### 4
+
+For the purposes of section 476 of the Act, **debt obligation** has the meaning assigned to that expression by subsection 2(1) of the Act.
+
+## Manner of Determining Total Debt Obligations
+
+#### 5
+
+For the purposes of section 476 of the Act, the aggregate of the total debt obligations of a property and casualty company or a marine company is the aggregate of the following less the total of the stated capital of the company:
+
+- (a) the debt obligations of the company, and
+
+- (b) any debt obligations of its prescribed subsidiaries that are not held by the company.
+
+## Total Assets
+
+#### 6
+
+For the purposes of section 476 of the Act, **total assets**, in respect of a property and casualty company or a marine company, at a particular time, means the total of the assets of the company that would be reported on its balance sheet prepared as at that time in accordance with the accounting principles and specifications of the Superintendent referred to in subsection 331(4) of the Act, less the total of the assets, determined in the same manner, of any subsidiary of the company that is not a prescribed subsidiary.
+
+## Prescribed Percentage of Total Assets
+
+#### 7
+
+For the purposes of section 476 of the Act, the prescribed percentage of the total assets of a property and casualty company or a marine company is 2 per cent.
+
