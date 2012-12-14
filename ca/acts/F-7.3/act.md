@@ -1,0 +1,52 @@
+---
+title: Federal Framework for Suicide Prevention Act
+title_fr: Loi sur le cadre fédéral de prévention du suicide
+id: F-7.3
+type: Act
+citation: S.C. 2012, c. 30
+current_to_date: 2025-07-24
+last_amended_date: 2012-12-14
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/acts/F-7.3/"
+---
+
+# Federal Framework for Suicide Prevention Act
+
+*An Act respecting a Federal Framework for Suicide Prevention*
+
+**S.C. 2012, c. 30**
+
+## Short Title
+
+#### 1 — Short title
+
+This Act may be cited as the Federal Framework for Suicide Prevention Act.
+
+## Federal Framework for Suicide Prevention
+
+#### 2 — Framework
+
+The Government of Canada must establish a federal framework for suicide prevention that
+
+- (a) recognizes that suicide, in addition to being a mental health issue, is a public health issue and that, as such, it is a health and safety priority; and
+
+- (b) designates the appropriate entity within the Government of Canada to assume responsibility for
+  - (i) providing guidelines to improve public awareness and knowledge about suicide,
+  - (ii) disseminating information about suicide, including information concerning its prevention,
+  - (iii) making publically available existing statistics about suicide and related risk factors,
+  - (iv) promoting collaboration and knowledge exchange across domains, sectors, regions and jurisdictions,
+  - (v) defining best practices for the prevention of suicide, and
+  - (vi) promoting the use of research and evidence-based practices for the prevention of suicide.
+
+## Consultations
+
+#### 3 — Consultations
+
+Within 180 days after the day on which this section comes into force, the Government of Canada must enter into consultations with relevant non-governmental organizations, relevant entities within the governments of the provinces and territories and relevant federal departments, in order to share information and align the elements of the framework described in section 2 with existing efforts that relate to suicide prevention.
+
+## Report
+
+#### 4 — Report
+
+Within four years after the coming into force of this Act and every two years thereafter, the entity designated in accordance with paragraph 2(b) must report to Canadians on its progress and activities related to the federal framework for suicide prevention.
+
