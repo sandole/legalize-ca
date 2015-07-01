@@ -1,0 +1,31 @@
+---
+title: Ministerial Responsibilities Under the Immigration and Refugee Protection Act Order
+title_fr: 
+id: SI/2015-52
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2015-07-01
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SI/2015-52/"
+enabling_authority: IMMIGRATION AND REFUGEE PROTECTION ACT
+---
+
+# Ministerial Responsibilities Under the Immigration and Refugee Protection Act Order
+
+#### 1 — Definition of **Act**
+
+In this Order, **Act** means the Immigration and Refugee Protection Act.
+
+#### 2 — Minister of Public Safety and Emergency Preparedness
+
+The Minister of Public Safety and Emergency Preparedness is the Minister for the purposes of subsections 20.1(1), 63(5) and 77(1), section 81, subsection 82.1(1), section 82.4, subsection 109(1) and paragraph 173(b) of the Act.
+
+#### 3 — Dual responsibility
+
+The Minister of Public Safety and Emergency Preparedness is, in respect of those matters for which he or she is responsible under the Act, the Minister for the purposes of section 6, subsections 15(4) and 16(2.1), sections 21 and 73, subsection 77(2), sections 86, 87 and 110, subsection 146(1), section 147, subsection 167(1), sections 169, 170 and 171 and subsection 175(2) of the Act. The Minister of Citizenship and Immigration is the Minister for the purposes of those provisions in respect of all other matters.
+
+#### 4 — Coming into force
+
+This Order comes into force on the day on which it is published in the Canada Gazette, Part II.
+
