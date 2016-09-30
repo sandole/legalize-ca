@@ -1,0 +1,172 @@
+---
+title: Port of Prince Rupert Liquefied Natural Gas Facilities Regulations
+title_fr: Règlement sur les installations de gaz naturel liquéfié au port de Prince-Rupert
+id: SOR/2016-260
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2016-09-30
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/2016-260/"
+enabling_authority: CANADA MARINE ACT
+---
+
+# Port of Prince Rupert Liquefied Natural Gas Facilities Regulations
+
+## Interpretation
+
+#### 1 — Definitions
+
+The following definitions apply in these Regulations.
+
+> **incorporated laws** means the statutes and regulations of British Columbia, or the portions of them, that are in force and that are incorporated by reference by the schedule, as amended from time to time and as adapted by sections 11 to 21. (**texte législatif incorporé**)
+
+> **liquefied natural gas activity** means the processing or storage of natural gas or, to the extent that it relates to the process of liquefying natural gas and making it available for transfer onto a ship, the construction or operation of a pipeline or facility. (**activité de gaz naturel liquéfié**)
+
+> **liquefied natural gas related activity** means a **related activity**, as defined in section 1(2) of the British Columbia Oil and Gas Activities Act, S.B.C. 2008, c. 36, the carrying out of which is required for or facilitates the carrying out of a liquefied natural gas activity. (**activité connexe au gaz naturel liquéfié**)
+
+> **port of Prince Rupert** means the navigable waters under the jurisdiction of the Prince Rupert Port Authority and the real property and immovables that the port authority manages, holds or occupies as set out in its letters patent. (**port de Prince-Rupert**)
+
+#### 2 — British Columbia Interpretation Act
+
+The incorporated laws are to be interpreted in accordance with the British Columbia Interpretation Act, R.S.B.C. 1996, c. 238, as amended from time to time, and, for that purpose, a reference to “enactment” in that Act is to be read to include the incorporated laws.
+
+#### 3 — British Columbia statutes and regulations
+
+Unless otherwise indicated in these Regulations, the statutes and regulations referred to in sections 14 to 21 are statutes and regulations of British Columbia.
+
+## Designated Class of Undertaking
+
+#### 4 — Paragraph 64.1(2)(a) of the Canada Marine Act
+
+For the purposes of paragraph 64.1(2)(a) of the Canada Marine Act, liquefied natural gas activities and liquefied natural gas related activities at the port of Prince Rupert are designated as a class of undertaking to which these Regulations apply.
+
+## Application of Laws
+
+#### 5 — Incorporation by reference
+
+**5(1)** Subject to subsection (2), the incorporated laws apply in respect of liquefied natural gas activities and liquefied natural gas related activities at the port of Prince Rupert.
+
+**5(2)** The provisions of the British Columbia Drinking Water Protection Act, S.B.C. 2001, c. 9, that are incorporated laws, and the regulations made under that Act that are incorporated laws, apply only to the construction, operation and use of a work camp in connection with the carrying out of a liquefied natural gas activity or liquefied natural gas related activity at the port of Prince Rupert.
+
+#### 6 — Incorporation — procedural matters
+
+**6(1)** Unless otherwise provided in these Regulations and subject to the adaptations set out in sections 11 to 21, the following are to conform to the laws of British Columbia, whether or not those laws have been specified in the schedule:
+
+- (a) the enforcement of incorporated laws;
+
+- (b) the prosecution of an offence, or any other proceedings, in relation to the contravention of an incorporated law;
+
+- (c) the review or appeal of an action or decision taken, or of a failure to take an action that could have been taken, under an incorporated law; and
+
+- (d) any requirements for notice or service in relation to an action to be taken under an incorporated law.
+
+**6(2)** For the purposes of subsection (1), a person or body that has a power, duty or function under a law of British Columbia has the same power, duty or function in respect of any actions taken under that subsection.
+
+#### 7 — Interpretation
+
+**7(1)** The incorporated laws are to be read without reference to the following:
+
+- (a) spent provisions;
+
+- (b) provisions appointing a person, providing for the remuneration of a person, or establishing or continuing a provincial body, program or fund;
+
+- (c) provisions relating to the internal management of a provincial body;
+
+- (d) provisions requiring or authorizing money to be paid from the Consolidated Revenue Fund of British Columbia; and
+
+- (e) provisions authorizing the Lieutenant Governor in Council, a minister of the Crown in right of the province, or a provincial body to make regulations of general application.
+
+**7(2)** Despite paragraph (1)(b),
+
+- (a) a person appointed to a position under a law of British Columbia that is incorporated by reference in these Regulations is considered to have been appointed to the same position for the purposes of these Regulations for as long as the person remains in that position under that law of British Columbia; and
+
+- (b) a provincial body, program or fund established or continued under a law of British Columbia that is incorporated by reference in these Regulations is considered to have been established or continued for the purposes of these Regulations.
+
+**7(3)** For greater certainty, a person or body that has a power, duty or function under a law of British Columbia that is incorporated by reference in these Regulations has the same power, duty or function under these Regulations, subject to the adaptations set out in sections 11 to 21.
+
+**7(4)** If a law of British Columbia is incorporated by reference in these Regulations, a reference to that law in an incorporated law or in any notice, form, instrument or other document issued under an incorporated law is to be read as a reference to that law as incorporated by reference in, and as adapted by, these Regulations.
+
+#### 8 — Offence
+
+**8(1)** A person who contravenes a provision of an incorporated law within the port of Prince Rupert is guilty of an offence punishable on summary conviction under these Regulations if similar acts or omissions outside the port of Prince Rupert constitute an offence under an equivalent provision of the laws of British Columbia incorporated by reference in these Regulations or under a provision of the laws of British Columbia that was adapted for the purposes of these regulations, and is subject to the same fines or term of imprisonment, or both, set out in the laws of British Columbia that apply for the contravention of the equivalent or adapted provision.
+
+**8(2)** A person who contravenes a provision of an incorporated law within the port of Prince Rupert is liable to the same administrative monetary penalty as set out in the laws of British Columbia that would apply with respect to a similar act or omission outside the port of Prince Rupert that constitutes a contravention of the equivalent provision of the laws of British Columbia incorporated by reference in these Regulations, or the provision of the laws of British Columbia that was adapted for the purposes of these Regulations.
+
+#### 9 — Financial requirements under lease
+
+If an incorporated law requires a cash deposit or other financial security to be given, that requirement applies in addition to the requirements of any lease of the lands or navigable waters of the port of Prince Rupert in relation to cash deposits or other financial security.
+
+## Transitional Provision
+
+#### 10 — Previous permits, authorizations, orders and exemptions deemed valid
+
+Any permits, authorizations, orders or exemptions — including any amendments to them — issued by the British Columbia Oil and Gas Commission in relation to liquefied natural gas activities and liquefied natural gas related activities at the port of Prince Rupert before the day on which these Regulations come into force are considered to have been issued under these Regulations and to be valid for the purposes of these Regulations.
+
+## Adaptations Applicable to all Incorporated Laws
+
+#### 11 — Exclusion
+
+Unless otherwise provided in these Regulations, a provision of an incorporated law that imposes an obligation, liability or penalty on an owner, occupier, public authority, public body or unspecified person or entity does not apply to Her Majesty in right of Canada or to the Prince Rupert Port Authority.
+
+#### 12 — Limitation on searches and inspections
+
+A power to conduct searches or inspections under an incorporated law, including the power to enter premises, does not include the power to enter or search, or to inspect anything in, a federal government office or an office of the Prince Rupert Port Authority without the consent of the person who is or appears to be in charge of those premises.
+
+#### 13 — Limitation with respect to documents
+
+A power to seize, remove or compel the production of documents under an incorporated law does not include the power to seize, remove or compel the production of a document in the possession of the federal government or the Prince Rupert Port Authority without the consent of the person in possession of the document.
+
+## Adaptation to the Environmental Management Act
+
+#### 14 — Adaptation to the definition **waste**
+
+The definition **waste** in section 1(1) of the Environmental Management Act is to be read without reference to paragraph (g).
+
+## Adaptations to the Oil and Gas Activities Act and the Regulations Made Under It
+
+### Oil and Gas Activities Act
+
+#### 15 — General adaptation
+
+For the purposes of the portion of the Oil and Gas Activities Act and the regulations made under that Act that are specified in the schedule, the port of Prince Rupert is to be considered private land.
+
+#### 16 — Reliance on Prince Rupert Port Authority authorizations
+
+Instead of issuing a permit or giving an authorization under the Oil and Gas Activities Act, the British Columbia Oil and Gas Commission may rely on a permit issued, or other authorization given, by the Prince Rupert Port Authority before the day on which these Regulations come into force.
+
+#### 17 — Adaptation to definition **land owner**
+
+**17(1)** The definition **land owner** in section 1(2) of the Oil and Gas Activities Act is to be read as follows:
+
+**17(2)** The definition **specified enactment** in section 1(2) of the Oil and Gas Activities Act is to be read with reference only to section (a) of that definition.
+
+**17(3)** The definition **specified provision** in section 1(2) of the Oil and Gas Activities Act is to be read without reference to sections (b) to (e) of that definition.
+
+#### 18 — Adaptation to section 34
+
+Section 34 of the Oil and Gas Activities Act is to be read as follows:
+
+#### 19 — Adaptation to section 56(2)
+
+In section 56(2) of the Oil and Gas Activities Act, a reference to “government” is to be read to include Her Majesty in right of Canada.
+
+#### 20 — Adaptation to sections 74(2)(a) and 76(6)(a)
+
+In sections 74(2)(a) and 76(6)(a) of the Oil and Gas Activities Act, a reference to “person” is to be read to exclude Her Majesty in right of Canada.
+
+### Emergency Management Regulation
+
+#### 21 — Adaptation to section 3(1)(c)
+
+Section 3(1)(c) of the Emergency Management Regulation is to be read as follows:
+
+## Coming into Force
+
+#### 22 — Registration
+
+These Regulations come into force on the day on which they are registered.
+
+## SCHEDULE
+### British Columbia Statutes and Regulations Incorporated by Reference
+
