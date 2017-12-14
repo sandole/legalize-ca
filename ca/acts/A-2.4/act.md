@@ -1,0 +1,128 @@
+---
+title: Agreement on Internal Trade Implementation Act
+title_fr: Loi de mise en oeuvre de l’Accord sur le commerce intérieur
+id: A-2.4
+type: Act
+citation: S.C. 1996, c. 17
+current_to_date: 2025-07-24
+last_amended_date: 2017-12-14
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/acts/A-2.4/"
+---
+
+# Agreement on Internal Trade Implementation Act
+
+*An Act to implement the Agreement on Internal Trade*
+
+**S.C. 1996, c. 17**
+
+## Short Title
+
+#### 1
+
+[Repealed, 2017, c. 33, s. 228]
+
+## Interpretation
+
+#### 2
+
+[Repealed, 2017, c. 33, s. 228]
+
+## Purpose
+
+#### 3
+
+[Repealed, 2017, c. 33, s. 228]
+
+## Her Majesty
+
+#### 4
+
+[Repealed, 2017, c. 33, s. 228]
+
+## General
+
+#### 5
+
+[Repealed, 2017, c. 33, s. 228]
+
+#### 6
+
+[Repealed, 2017, c. 33, s. 228]
+
+## Implementation of the Agreement Generally
+
+### Approval of Agreement
+
+#### 7
+
+[Repealed, 2017, c. 33, s. 228]
+
+### Designation of Minister
+
+#### 8
+
+[Repealed, 2017, c. 33, s. 228]
+
+### Orders Made Under Chapter 17 of Agreement
+
+#### 8.1
+
+[Repealed, 2017, c. 33, s. 228]
+
+#### 8.2
+
+[Repealed, 2017, c. 33, s. 228]
+
+#### 8.3
+
+[Repealed, 2017, c. 33, s. 228]
+
+### Orders of Governor in Council
+
+#### 9
+
+[Repealed, 2017, c. 33, s. 228]
+
+### Committee on Internal Trade
+
+#### 10
+
+[Repealed, 2017, c. 33, s. 228]
+
+#### 11
+
+[Repealed, 2017, c. 33, s. 228]
+
+### Panels and Committees
+
+#### 12
+
+[Repealed, 2017, c. 33, s. 228]
+
+#### 13
+
+[Repealed, 2017, c. 33, s. 228]
+
+### Appointments
+
+#### 14
+
+[Repealed, 2017, c. 33, s. 228]
+
+#### 15
+
+[Repealed, 2017, c. 33, s. 228]
+
+## Related and Consequential Amendments
+
+#### 16 to 19
+
+[Repealed, 2017, c. 33, s. 228]
+
+## Coming into Force
+
+#### 20
+
+[Repealed, 2017, c. 33, s. 228]
+
