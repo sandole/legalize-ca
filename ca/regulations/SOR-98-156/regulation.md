@@ -1,0 +1,211 @@
+---
+title: Industrial Hemp Regulations
+title_fr: Règlement sur le chanvre industriel
+id: SOR/98-156
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2018-10-17
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/98-156/"
+enabling_authority: CONTROLLED DRUGS AND SUBSTANCES ACT
+---
+
+# Industrial Hemp Regulations
+
+## Interpretation
+
+#### 1
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Application
+
+#### 2
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 3
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Prohibition
+
+#### 4
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Licensing and Authorization
+
+#### 5
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 6
+
+[Repealed, SOR/2018-147, s. 33]
+
+### Application
+
+#### 7
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 8
+
+[Repealed, SOR/2018-147, s. 33]
+
+### Issuance
+
+#### 9
+
+[Repealed, SOR/2018-147, s. 33]
+
+### Amendments
+
+#### 10
+
+[Repealed, SOR/2018-147, s. 33]
+
+### Notification
+
+#### 11
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 12
+
+[Repealed, SOR/2018-147, s. 33]
+
+### Revocation
+
+#### 13
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Cultivation
+
+#### 14
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 15
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 16
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 17
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Importation
+
+#### 18
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 19
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 20
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 21
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 22
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 23
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 24
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 25
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Exportation
+
+#### 26
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 27
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 28
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 29
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 30
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Possession
+
+#### 31
+
+[Repealed, SOR/2018-147, s. 33]
+
+## General
+
+#### 32
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 33
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 34
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 35
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Security Measures
+
+#### 36
+
+[Repealed, SOR/2018-147, s. 33]
+
+#### 37
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Records, Books, Electronic Data and other Documents
+
+#### 38
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Approved Cultivars
+
+#### 39
+
+[Repealed, SOR/2018-147, s. 33]
+
+## Coming into Force
+
+#### 40
+
+[Repealed, SOR/2018-147, s. 33]
+
