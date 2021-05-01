@@ -1,0 +1,145 @@
+---
+title: Corded Window Coverings Regulations
+title_fr: Règlement sur les couvre-fenêtres à cordes
+id: SOR/2019-97
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2021-05-01
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/2019-97/"
+enabling_authority: CANADA CONSUMER PRODUCT SAFETY ACT
+---
+
+# Corded Window Coverings Regulations
+
+## Interpretation
+
+#### 1 — Definitions
+
+The following definitions apply in these Regulations.
+
+> **cord** means any of the following:
+
+- (a) a band, rope, strap, string, chain, wire or any other component that, when any tension is removed, is capable of folding in every direction; or
+
+- (b) any combination of components that are connected end to end that, when any tension is removed, is capable of folding in every direction. (**corde**)
+
+> **corded window covering** means an indoor window covering that is equipped with at least one cord. (**couvre-fenêtre à cordes**)
+
+> **loop** means a shape, the majority of which is formed by a reachable cord, that creates a completely bounded opening. (**boucle**)
+
+> **reachable** with respect to a cord, refers to the part of the cord that any person can touch when the corded window covering has been installed, whether the window covering is fully opened, fully closed or in any position in between. (**atteignable**)
+
+## Specifications
+
+#### 2 — Small parts
+
+Every part of a corded window covering that is accessible to a child and is small enough to be totally enclosed in a small parts cylinder as illustrated in Schedule 1 must be affixed to the corded window covering so that the part does not become detached when it is subjected to a force of 90 N applied in any direction.
+
+#### 3 — Lead content
+
+Every external component of a corded window covering must not contain more than 90 mg/kg of lead when tested in accordance with the principles set out in the Organisation for Economic Co-operation and Development document entitled OECD Principles of Good Laboratory Practice, Number 1 of the OECD Series on Principles of Good Laboratory Practice and Compliance Monitoring, ENV/MC/CHEM(98)17, the English version of which is dated January 21, 1998 and the French version of which is dated March 6, 1998.
+
+#### 4 — Unreachable cords
+
+A cord that is not reachable must remain so, whether the corded window covering is fully opened, fully closed or in any position in between, throughout the useful life of the corded window covering.
+
+#### 5 — Reachable cord with one free end — length
+
+A reachable cord with one free end must not exceed 22 cm in length when it is pulled in any direction by the gradual application of force attaining 35 N.
+
+#### 6 — Reachable cord between two consecutive contact points — length
+
+A reachable cord with no free end must not exceed 22 cm in length between two consecutive contact points when it is pulled in any direction by the gradual application of force attaining 35 N.
+
+#### 7 — Loop created by a reachable cord — perimeter
+
+If a reachable cord is pulled in any direction by the gradual application of force attaining 35 N, the perimeter of any loop, whether it is existing, created or enlarged, must not exceed 44 cm.
+
+#### 8 — Two reachable cords
+
+If two reachable cords with one free end each can be connected to one another, end to end, after each has been pulled in any direction by the gradual application of force attaining 35 N, the following criteria must be met:
+
+- (a) the length of the resulting cord must not exceed 22 cm; and
+
+- (b) the perimeter of the loop that is created must not exceed 44 cm.
+
+## Information and Advertising
+
+#### 9 — Reference to Canada Consumer Product Safety Act or Regulations
+
+Information that appears on a corded window covering, that accompanies one or that is in any advertisement for one must not make any direct or indirect reference to the Canada Consumer Product Safety Act or these Regulations.
+
+#### 10 — Presentation — general
+
+The information required by these Regulations must
+
+- (a) appear in both English and French;
+
+- (b) be legible and prominently and clearly displayed and, in particular, the characters must be in a colour that contrasts sharply with the background;
+
+- (c) remain legible and visible throughout the useful life of the corded window covering under normal conditions of transportation, storage, sale and use; and
+
+- (d) in the case of information that is required on the corded window covering, be indelibly printed on the corded window covering itself or on a label that is permanently affixed to it.
+
+#### 11 — Print
+
+**11(1)** The required information must be printed in a standard sans-serif type that
+
+- (a) is not compressed, expanded or decorative; and
+
+- (b) has a large x-height relative to the ascender or descender of the type, as illustrated in Schedule 2.
+
+**11(2)** The height of the type is determined by measuring an upper case letter or a lower case letter that has an ascender or descender, such as “b” or “p”.
+
+#### 12 — Signal words
+
+**12(1)** The signal words “Warning” and “Mise en garde” must be in boldfaced, upper case type not less than 5 mm in height.
+
+**12(2)** All other required information must be in type not less than 2.5 mm in height.
+
+#### 13 — Required information — general
+
+The following information must appear on every corded window covering, as well as on any packaging in which the corded window covering is displayed to the consumer:
+
+- (a) its model name or model number;
+
+- (b) its date of manufacture, consisting of the year and either the month or week, listed in that order;
+
+- (c) in the case of a corded window covering that is manufactured in Canada, the name and principal place of business of the manufacturer or the person for whom the corded window covering was manufactured; and
+
+- (d) in the case of a corded window covering that is imported for commercial purposes, the name and principal place of business of the manufacturer and the importer.
+
+#### 14 — Instructions — assembly, installation and operation
+
+The following instructions must accompany every corded window covering in text, drawings or photographs, or in any combination of them:
+
+- (a) how to assemble the corded window covering and a quantitative list of its parts, if it is sold not fully assembled;
+
+- (b) how to install it; and
+
+- (c) how to operate it.
+
+#### 15 — Warning
+
+The following warning or its equivalent must appear on every corded window covering, the packaging of the corded window covering, any accompanying instructions and all of the advertisements for the corded window covering:
+
+## Repeal
+
+#### 16
+
+The Corded Window Covering Products Regulations are repealed.
+
+## Coming into Force
+
+#### 17
+
+These Regulations come into force on the second anniversary of the day on which they are published in the Canada Gazette, Part II.
+
+## SCHEDULE 1
+### Small Parts Cylinder
+
+## SCHEDULE 2
+### Standard Sans-serif Type
+
