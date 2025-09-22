@@ -1,0 +1,98 @@
+---
+title: Steel Goods and Aluminum Goods Surtax Order
+title_fr: Décret imposant une surtaxe sur les marchandises en acier et les marchandises en aluminium
+id: SOR/2025-154
+type: Regulation
+citation: 
+current_to_date: 2025-09-29
+last_amended_date: 2025-09-22
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/2025-154/"
+enabling_authority: CUSTOMS TARIFF
+---
+
+# Steel Goods and Aluminum Goods Surtax Order
+
+## Interpretation
+
+#### 1 — Definitions
+
+The following definitions apply in this Order.
+
+> **aluminum goods** means
+
+- (a) goods that are classified under a tariff item set out in Part 2 of the schedule; or
+
+- (b) goods that are classified under a tariff item of Chapter 99 of the List of Tariff Provisions that are otherwise classifiable under a tariff item set out in Part 2 of the schedule. (**marchandises en aluminium**)
+
+> **steel goods** means
+
+- (a) goods that are classified under a tariff item set out in Part 1 of the schedule; or
+
+- (b) goods that are classified under a tariff item of Chapter 99 of the List of Tariff Provisions that are otherwise classifiable under a tariff item set out in Part 1 of the schedule. (**marchandises en acier**)
+
+#### 2 — Steel melted and poured in China
+
+**2(1)** For the purposes of this Order, goods contain steel melted and poured in China if the raw steel, or any portion of the raw steel, contained in the goods was first produced in a liquid state in a steel-making furnace and poured into its first solid state — which can take the form of a semi-finished or finished steel mill product — in China.
+
+**2(2)** For the purposes of this Order, goods contain aluminum smelted and cast in China if
+
+- (a) the largest volume — or, if any, second largest volume — of primary aluminum contained in the goods was produced in China; or
+
+- (b) the aluminum contained in the goods was most recently liquified and cast into a solid state — which can take the form of a semi-finished or finished aluminum product — in China.
+
+## Surtax
+
+#### 3 — Surtax — steel goods
+
+**3(1)** Steel goods that contain steel melted and poured in China are subject to a surtax in the amount of 25% of the value for duty determined in accordance with sections 47 to 55 of the Customs Act.
+
+**3(2)** Steel goods are deemed to contain steel melted and poured in China if the importer fails to provide, when requested by an officer, a certificate that demonstrates that the goods do not contain steel melted and poured in China.
+
+#### 4 — Surtax — aluminum goods
+
+**4(1)** Aluminum goods that contain aluminum smelted and cast in China are subject to a surtax in the amount of 25% of the value for duty determined in accordance with sections 47 to 55 of the Customs Act.
+
+**4(2)** Aluminum goods are deemed to contain aluminum smelted and cast in China if the importer fails to provide, when requested by an officer, a certificate that demonstrates that
+
+- (a) the largest volume — and, if any, second largest volume — of primary aluminum contained in the goods was produced in a country other than China; and
+
+- (b) the aluminum contained in the goods was most recently liquified and cast into a solid state in a country other than China.
+
+#### 5 — Exceptions
+
+Despite sections 3 and 4, the following steel goods and aluminum goods are not subject to the surtax:
+
+- (a) goods that are accounted for under subsection 32(1), (3) or (5) of the Customs Act in a single declaration and that have a cumulative value for duty of $5000 or less;
+
+- (b) goods that are subject to a surtax under the China Surtax Order (2024);
+
+- (c) goods that are casual goods, as defined in section 2 of the Persons Authorized to Account for Casual Goods Regulations;
+
+- (d) goods that are classified under a tariff item of Chapter 98 of the List of Tariff Provisions, even if the goods are otherwise classifiable under a tariff item set out in the schedule;
+
+- (e) goods that originate in the United States, as determined in accordance with the Determination of Country of Origin for the Purpose of Marking Goods (CUSMA Countries) Regulations; and
+
+- (f) goods that are in transit to Canada on the day on which this Order comes into force.
+
+## Amendments to This Order
+
+#### 6
+
+[Amendments]
+
+#### 7
+
+[Amendments]
+
+## Coming into Force
+
+#### 8 — Registration
+
+**8(1)** Subject to subsection (2), this Order comes into force on July 31, 2025, but if it is registered after that day, it comes into force on the day on which it is registered.
+
+**8(2)** Sections 6 and 7 come into force on September 22, 2025.
+
+## SCHEDULE
+### Tariff Items — Goods Subject to Surtax
+
