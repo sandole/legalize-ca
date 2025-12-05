@@ -1,0 +1,47 @@
+---
+title: Certain Fees in Respect of the Issuance of Identity and Travel Documents (Iran) Remission Order
+title_fr: 
+id: SI/2025-119
+type: Regulation
+citation: 
+current_to_date: 2025-12-10
+last_amended_date: 2025-12-05
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SI/2025-119/"
+enabling_authority: FINANCIAL ADMINISTRATION ACT
+---
+
+# Certain Fees in Respect of the Issuance of Identity and Travel Documents (Iran) Remission Order
+
+#### 1 — Definition of document
+
+In this Order, **document** means any of the following:
+
+- (a) a passport, as defined in section 2 of the Canadian Passport Order;
+
+- (b) a certificate of citizenship, as defined in subsection 2(1) of the Citizenship Act;
+
+- (c) a travel document issued to a permanent resident under subsection 31(3) of the Immigration and Refugee Protection Act;
+
+- (d) an emergency travel document.
+
+#### 2 — Remission
+
+Remission is granted to any person who meets the conditions set out in section 3 of the fees paid or payable set out in any of the following provisions, in respect of a document:
+
+- (a) paragraph 7(c) and items 9, 10 and 14 of the schedule to the Passport and Other Travel Document Services Fees Regulations;
+
+- (b) item 6 of the schedule to the Citizenship Regulations;
+
+- (c) section 4 of the Consular Services Fees Regulations;
+
+- (d) section 315 of the Immigration and Refugee Protection Regulations.
+
+#### 3 — Conditions
+
+Remission is granted on condition that
+
+- (a) at some time during the period beginning on February 9, 2023 and ending on February 28, 2025, the person, as a Canadian citizen or permanent resident of Canada, was in Iran and was required to travel on an urgent basis as a result of the deteriorating human rights situation in Iran; and
+
+- (b) during the period referred to in paragraph (a), the person, or a person acting on their behalf, submitted an application for the issuance of the document.
+
