@@ -1,0 +1,61 @@
+---
+title: Portions of the Department of Agriculture and Agri-Food Divestiture Regulations
+title_fr: Règlement sur la cession de secteurs du ministère de l’Agriculture et de l’Agroalimentaire
+id: SOR/2010-291
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2016-06-23
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/2010-291/"
+enabling_authority: PUBLIC SERVICE SUPERANNUATION ACTFINANCIAL ADMINISTRATION ACT
+---
+
+# Portions of the Department of Agriculture and Agri-Food Divestiture Regulations
+
+#### 1 — New employer
+
+For the purposes of these Regulations, **new employer** means a person or body who, by reason of an agreement with Her Majesty in right of Canada, carries out the activities that were formerly carried out by a portion of the Department of Agriculture and Agri-Food.
+
+#### 2 — Application
+
+**2(1)** These Regulations apply to a person who, by reason of an agreement between Her Majesty in right of Canada and a new employer, ceases to be employed in the public service and becomes employed by the new employer.
+
+**2(2)** However, these Regulations do not apply to a person who becomes re-employed by the new employer.
+
+**2(3)** Moreover, sections 4 to 6 do not apply to the survivor and children of a person who has received a return of contributions or has exercised an option in accordance with subsection 3(2).
+
+#### 3 — When certain provisions are applicable
+
+**3(1)** Sections 12 to 13.01 of the Public Service Superannuation Act (the “Act”) only apply to the person on or after the day on which they cease to be employed by the new employer.
+
+**3(2)** However, if on or after January 1, 2010, were it not for these Regulations, a person would be entitled to a return of contributions under subsections 12(3) or 12.1(4) of the Act, they may request, in writing, the return of contributions within one year after the day on which they cease to be employed in the public service and become employed by the new employer, and if in the same circumstances, a person would be entitled to exercise an option in favour of the transfer value referred to in section 13.01 of the Act, they may exercise the option within the same period.
+
+#### 4 — Benefits for survivor and children
+
+The survivor and children of a person who dies while employed by the new employer are entitled to one of the following benefits to which they would have been entitled if the person had been employed in the public service:
+
+- (a) the death benefit under subsection 12(8) or 12.1(8) of the Act; or
+
+- (b) the allowances referred to in subsection 13(3) or 13.001(3) of the Act.
+
+#### 5 — Subsection 26(2) of Act
+
+For the purposes of subsection 26(2) of the Act, a person is deemed to cease to be employed in the public service on the day on which they cease to be employed by the new employer.
+
+#### 6 — Subsection 10(5) of Act
+
+For the purposes of subsection 10(5) of the Act, the one-year period referred to in paragraph (a) of that subsection begins on the day on which the person ceases to be employed by the new employer.
+
+#### 7 — Pensionable service
+
+For the purposes of sections 12 to 13.01 of the Act, pensionable service includes the period of service that begins on the day on which the person ceases to be employed in the public service and that ends on the day on which they cease to be employed by the new employer.
+
+#### 8 — Sections 12 to 13.01 of Act
+
+For the purposes of sections 12 to 13.01 of the Act, the age of the person when they cease to be employed in the public service is their age on the day on which they cease to be employed by the new employer.
+
+#### 9 — Coming into force
+
+These Regulations are deemed to have come into force on January 1, 2010.
+

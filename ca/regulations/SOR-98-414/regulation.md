@@ -1,0 +1,194 @@
+---
+title: Regulations Respecting the Election of Directors of The Canadian Wheat Board
+title_fr: Règlement sur l’élection des administrateurs de la Commission canadienne du blé
+id: SOR/98-414
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2013-08-01
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/98-414/"
+enabling_authority: CANADIAN WHEAT BOARD ACT
+---
+
+# Regulations Respecting the Election of Directors of The Canadian Wheat Board
+
+## Interpretation
+
+#### 1
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Election Coordinator
+
+#### 2
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 3
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Electoral Districts
+
+#### 4
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Voters
+
+#### 5
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Voters List
+
+#### 6
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 7
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 8
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 9
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Candidates for Election
+
+#### 10
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Nominations
+
+#### 11
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 12
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 13
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Return of Deposits
+
+#### 14
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Withdrawal of Candidate
+
+#### 15
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Acclamation
+
+#### 16
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Manner of Voting
+
+#### 17
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 18
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 19
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Counting and Reporting Votes
+
+#### 20
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Election Report
+
+#### 21
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Retention of Documents
+
+#### 22
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Secrecy
+
+#### 23
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Election Spending
+
+#### 24
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 25
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 26
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 27
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 28
+
+[Repealed, SOR/2008-255, s. 2]
+
+#### 28.01
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 28.02
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Report to President
+
+#### 28.1
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Term of Office
+
+#### 29
+
+[Repealed, SOR/2013-19, s. 6]
+
+#### 30
+
+[Repealed, SOR/2013-19, s. 6]
+
+## Coming into Force
+
+#### 31
+
+[Repealed, SOR/2013-19, s. 6]
+
+## SCHEDULE 1
+### Electoral Districts
+
+## SCHEDULE 2
+

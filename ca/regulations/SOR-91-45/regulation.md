@@ -1,0 +1,98 @@
+---
+title: Input Tax Credit Information (GST/HST) Regulations
+title_fr: Règlement sur les renseignements nécessaires à une demande de crédit de taxe sur les intrants (TPS/TVH)
+id: SOR/91-45
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2024-06-20
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/91-45/"
+enabling_authority: EXCISE TAX ACT
+---
+
+# Input Tax Credit Information (GST/HST) Regulations
+
+#### 1
+
+[Repealed, SOR/2014-248, s. 16]
+
+## Interpretation
+
+#### 2
+
+In these Regulations,
+
+> **Act** means the Excise Tax Act; (**Loi**)
+
+> **intermediary** of a person, means, in respect of a supply made by the person, a registrant
+
+- (a) that, acting as agent of the person or under an agreement with the person, causes or facilitates the making of the supply, or
+
+- (b) that is deemed under subsection 177(1.11) of the Act to have acted as agent of the person in making the supply; (**intermédiaire**)
+
+> **provincial sales tax** means a tax prescribed by paragraph 3(b) of the Taxes, Duties and Fees (GST) Regulations; (**taxe de vente provinciale**)
+
+> **provincial sales tax paid or payable** means provincial sales tax that became payable or, if it had not become payable, was paid; (**taxe de vente provinciale payée ou payable**)
+
+> **status** means, in respect of a supply,
+
+- (a) exempt,
+
+- (b) taxable and zero-rated, or
+
+- (c) taxable and not zero-rated; (**catégorie**)
+
+> **supporting documentation** means the form in which information prescribed by section 3 is contained, and includes
+
+- (a) an invoice,
+
+- (b) a receipt,
+
+- (c) a credit-card receipt,
+
+- (d) a debit note,
+
+- (e) a book or ledger of account,
+
+- (f) a written contract or agreement,
+
+- (g) any record contained in a computerized or electronic retrieval or data storage system, and
+
+- (h) any other document validly issued or signed by a registrant in respect of a supply made by the registrant in respect of which there is tax paid or payable; (**pièce justificative**)
+
+> **tax paid or payable** means tax that became payable or, if it had not become payable, was paid. (**taxe payée ou payable**)
+
+## Prescribed Information
+
+#### 3
+
+For the purposes of paragraph 169(4)(a) of the Act, the following information is prescribed information:
+
+- (a) where the total amount paid or payable shown on the supporting documentation in respect of the supply or, if the supporting documentation is in respect of more than one supply, the supplies, is less than $100,
+  - (i) the name of the supplier or the intermediary in respect of the supply, or the name under which the supplier or the intermediary does business,
+  - (ii) where an invoice is issued in respect of the supply or the supplies, the date of the invoice,
+  - (iii) where an invoice is not issued in respect of the supply or the supplies, the date on which there is tax paid or payable in respect thereof, and
+  - (iv) the total amount paid or payable for all of the supplies;
+
+- (b) where the total amount paid or payable shown on the supporting documentation in respect of the supply or, if the supporting documentation is in respect of more than one supply, the supplies, is $100 or more and less than $500,
+  - (i) the name of the supplier or the intermediary in respect of the supply, or the name under which the supplier or the intermediary does business, and the registration number assigned under section 241 of the Act to the supplier or the intermediary, as the case may be,
+  - (ii) the information set out in subparagraphs (a)(ii) to (iv),
+  - (iii) where the amount paid or payable for the supply or the supplies does not include the amount of tax paid or payable in respect thereof,
+    - (A) the amount of tax paid or payable in respect of each supply or in respect of all of the supplies, or
+    - (B) where provincial sales tax is payable in respect of each taxable supply that is not a zero-rated supply and is not payable in respect of any exempt supply or zero-rated supply,
+  - (iv) where the amount paid or payable for the supply or the supplies includes the amount of tax paid or payable in respect thereof and one or more supplies are taxable supplies that are not zero-rated supplies,
+    - (A) a statement to the effect that tax is included in the amount paid or payable for each taxable supply,
+    - (B) the total (referred to in this paragraph as the “total tax rate”) of the rates at which tax was paid or payable in respect of each of the taxable supplies that is not a zero-rated supply, and
+    - (C) the amount paid or payable for each such supply or the total amount paid or payable for all such supplies to which the same total tax rate applies, and
+  - (v) where the status of two or more supplies is different, an indication of the status of each taxable supply that is not a zero-rated supply; and
+
+- (c) where the total amount paid or payable shown on the supporting documentation in respect of the supply or, if the supporting documentation is in respect of more than one supply, the supplies, is $500 or more,
+  - (i) the information set out in paragraphs (a) and (b),
+  - (ii) the recipient’s name, the name under which the recipient does business or the name of the recipient’s duly authorized agent or representative,
+  - (iii) the terms of payment, and
+  - (iv) a description of each supply sufficient to identify it.
+
+## 4.
+### RELATED PROVISIONS
+

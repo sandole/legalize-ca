@@ -1,0 +1,58 @@
+---
+title: Internment of Persons of Ukrainian Origin Recognition Act
+title_fr: Loi portant reconnaissance de l’internement de personnes d’origine ukrainienne
+id: I-20.8
+type: Act
+citation: S.C. 2005, c. 52
+current_to_date: 2025-07-24
+last_amended_date: 2005-11-25
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/acts/I-20.8/"
+---
+
+# Internment of Persons of Ukrainian Origin Recognition Act
+
+*An Act to acknowledge that persons of Ukrainian origin were interned in Canada during the First World War and to provide for recognition of this event*
+
+**S.C. 2005, c. 52**
+
+#### 1 — Short title
+
+This Act may be cited as the Internment of Persons of Ukrainian Origin Recognition Act.
+
+#### 2 — Negotiations
+
+The Government of Canada shall undertake negotiations with the Ukrainian Canadian Congress, the Ukrainian Canadian Civil Liberties Association and the Ukrainian Canadian Foundation of Taras Shevchenko towards an agreement concerning measures that may be taken to recognize the internment of persons of Ukrainian origin in Canada during the First World War.
+
+#### 2.1 — Objective
+
+The measures shall have as their objective a better public understanding of
+
+- (a) the consequences of ethnic, religious or racial intolerance and discrimination; and
+
+- (b) the important role of the Canadian Charter of Rights and Freedoms in the respect and promotion of the values it reflects and the rights and freedoms it guarantees.
+
+#### 2.2 — Commemorative plaques
+
+The measures may include the installation of commemorative plaques at certain places where persons of Ukrainian origin were interned in Canada during the First World War.
+
+#### 3 — Public education measures
+
+The measures may also include the following public education measures:
+
+- (a) the exhibition of information concerning internment camps and the contribution made by persons of Ukrainian origin to the development of Canada; and
+
+- (b) the preparation of related educational materials.
+
+#### 4 — Commemorative postage stamps
+
+The Government of Canada and the Ukrainian Canadian Congress, the Ukrainian Canadian Civil Liberties Association and the Ukrainian Canadian Foundation of Taras Shevchenko may request the Canada Post Corporation to issue a commemorative stamp or set of stamps.
+
+#### 5 — Other commemorative measures
+
+The Government of Canada and the Ukrainian Canadian Congress, the Ukrainian Canadian Civil Liberties Association and the Ukrainian Canadian Foundation of Taras Shevchenko may consider any other measure that promotes the objective described in section 2.1.
+
+#### 6 — Interpretation
+
+Negotiations undertaken pursuant to section 2 shall not be interpreted as constituting an admission by Her Majesty in right of Canada of the existence of any legal obligation of Her Majesty in right of Canada to any person.
+

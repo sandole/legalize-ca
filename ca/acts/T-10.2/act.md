@@ -1,0 +1,30 @@
+---
+title: The British Columbia Indian Lands Settlement Act
+title_fr: Loi du règlement relatif aux terres des sauvages de la Colombie-Britannique
+id: T-10.2
+type: Act
+citation: S.C. 1920, c. 51
+current_to_date: 2025-07-24
+last_amended_date: 2003-01-01
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/acts/T-10.2/"
+---
+
+# The British Columbia Indian Lands Settlement Act
+
+*An Act to provide for the Settlement of Differences between the Governments of the Dominion of Canada and the Province of British Columbia respecting Indian Lands and certain other Indian Affairs in the said Province*
+
+**S.C. 1920, c. 51**
+
+#### 1 — Short title
+
+This Act may be cited as The British Columbia Indian Lands Settlement Act.
+
+#### 2 — Power given to Governor in Council to settle differences between Canada and B.C. with respect to Indian matters
+
+To the full extent to which the Governor in Council may consider it reasonable and expedient the Governor in Council may do, execute, and fulfil every act, deed, matter or thing necessary for the carrying out of the said Agreement between the Governments of the Dominion of Canada and the Province of British Columbia according to its true intent, and for giving effect to the report of the said Royal Commission, either in whole or in part, and for the full and final adjustment and settlement of all differences between the said Governments respecting Indian lands and Indian affairs in the Province.
+
+#### 3 — Power to order reductions or cutoffs from reserves without surrender by Indians; Further negotiations
+
+For the purpose of adjusting, readjusting or confirming the reductions or cutoffs from reserves in accordance with the recommendations of the Royal Commission, the Governor in Council may order such reductions or cutoffs to be effected without surrenders of the same by the Indians, notwithstanding any provisions of the Indian Act to the contrary, and may carry on such further negotiations and enter into such further agreements with the Government of the Province of British Columbia as may be found necessary for a full and final adjustment of the differences between the said Governments.
+

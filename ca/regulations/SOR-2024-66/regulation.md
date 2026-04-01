@@ -1,0 +1,59 @@
+---
+title: Approved Screening Devices Order
+title_fr: Arrêté sur les appareils de détection approuvés
+id: SOR/2024-66
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2024-04-17
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/2024-66/"
+enabling_authority: CRIMINAL CODE
+---
+
+# Approved Screening Devices Order
+
+## Approved Screening Devices
+
+#### 1 — Devices
+
+For the purposes of the definition approved screening device in section 320.11 of the Criminal Code, the following devices, each being a device that is designed to ascertain the presence of alcohol in a person’s blood, are approved:
+
+- (a) Alcolmeter S-L2;
+
+- (b) Alco-Sûr;
+
+- (c) Alcotest® 7410 PA3;
+
+- (d) Alcotest® 7410 GLC;
+
+- (e) Alco-Sensor IV DWF;
+
+- (f) Alco-Sensor IV PWF;
+
+- (g) Intoxilyzer 400D;
+
+- (h) Alco-Sensor FST;
+
+- (i) Dräger Alcotest 6810;
+
+- (j) Dräger Alcotest® 6820;
+
+- (k) Intoxilyzer 800;
+
+- (l) Alcotest 7000; and
+
+- (m) Alcotest 6000.
+
+## Repeal
+
+#### 2
+
+The Approved Screening Devices Order is repealed.
+
+## Coming into Force
+
+#### 3 — Registration
+
+This Order comes into force on the day on which it is registered.
+

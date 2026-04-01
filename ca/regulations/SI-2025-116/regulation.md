@@ -1,0 +1,57 @@
+---
+title: Certain Fees in Respect of the Issuance of Identity and Travel Documents (2025 Canada Wildfires) Remission Order
+title_fr: 
+id: SI/2025-116
+type: Regulation
+citation: 
+current_to_date: 2025-12-10
+last_amended_date: 2025-12-05
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SI/2025-116/"
+enabling_authority: FINANCIAL ADMINISTRATION ACT
+---
+
+# Certain Fees in Respect of the Issuance of Identity and Travel Documents (2025 Canada Wildfires) Remission Order
+
+#### 1 — Definition of document
+
+In this Order, **document** means any of the following:
+
+- (a) a passport, as defined in section 2 of the Canadian Passport Order;
+
+- (b) a certificate of citizenship, as defined in subsection 2(1) of the Citizenship Act;
+
+- (c) a permanent resident card referred to in subsection 53(1) of the Immigration and Refugee Protection Regulations;
+
+- (d) a certificate of identity;
+
+- (e) a refugee travel document issued under the United Nations Convention relating to the Status of Refugees, dated July 28, 1951, and the Protocol relating to the Status of Refugees, dated January 31, 1967.
+
+#### 2 — Remission
+
+Remission is granted to any person who meets the conditions set out in section 3 of the fees paid or payable set out in any of the following provisions, in respect of the replacement of a document:
+
+- (a) items 3 to 8, 14 and 15 of the schedule to the Passport and Other Travel Document Services Fees Regulations;
+
+- (b) item 6 of the schedule to the Citizenship Regulations;
+
+- (c) subsection 308(2) of the Immigration and Refugee Protection Regulations;
+
+- (d) section 4 of the Consular Services Fees Regulations.
+
+#### 3 — Conditions
+
+Remission is granted on condition that
+
+- (a) at some time during the period beginning on April 1, 2025 and ending on November 30, 2025, the person was in, or had their residence in, an area in Canada affected by a wildfire;
+
+- (b) the document was — while it was valid — lost, damaged, destroyed or rendered inaccessible as a result of the wildfire;
+
+- (c) during that period, the person, or a person acting on their behalf, made an application to replace the document;
+
+- (d) the application included a declaration made by the person, or a person acting on their behalf, stating that the the document was lost, damaged, destroyed or rendered inaccessible as a result of the wildfire and
+  - (i) proof that, at the time that the document was lost, damaged, destroyed or rendered inaccessible, the person had their residence in an area referred to in paragraph (a), or
+  - (ii) a declaration made by the person, or a person acting on their behalf, stating that, at that time, the person was in that area; and
+
+- (e) the fees in question have not been remitted under section 11 of the Passport and Other Travel Document Services Fees Regulations.
+

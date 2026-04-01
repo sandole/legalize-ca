@@ -1,0 +1,53 @@
+---
+title: Name use (Foreign Banks) Regulations
+title_fr: Règlement sur l’utilisation de la dénomination sociale (banques étrangères)
+id: SOR/2008-156
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2008-05-19
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/2008-156/"
+enabling_authority: BANK ACT
+---
+
+# Name use (Foreign Banks) Regulations
+
+## Interpretation
+
+#### 1 — Definition
+
+In these Regulations, **Act** means the Bank Act.
+
+## Disclosure Requirements
+
+#### 2 — Non-bank affiliate and foreign bank
+
+**2(1)** For the purpose of paragraph 983(4)(g) of the Act, the word “bank”, “banker” or “banking” may be used in a description of the corporate relationship between a non-bank affiliate of a foreign bank, within the meaning of subsection 507(1) of the Act, and a foreign bank that controls the non-bank affiliate if the description includes a statement that the foreign bank is not regulated in Canada as a financial institution, a bank holding company or an insurance holding company.
+
+**2(2)** Subsection (1) does not apply if the foreign bank is an authorized foreign bank.
+
+#### 3 — Non-bank affiliate and entity associated with foreign bank
+
+**3(1)** For the purpose of paragraph 983(4)(h) of the Act, the word “bank”, “banker” or “banking” may be used in a description of the corporate relationship between a non-bank affiliate of a foreign bank, within the meaning of subsection 507(1) of the Act, and an entity associated with a foreign bank that controls the non-bank affiliate if the description includes a statement that the entity associated with a foreign bank is not regulated in Canada as a financial institution, a bank holding company or an insurance holding company.
+
+**3(2)** Subsection (1) does not apply if the entity associated with a foreign bank is one described in any of paragraphs 468(1)(c) to (i) of the Act.
+
+#### 4 — Term and condition re: use of name of foreign bank
+
+**4(1)** For the purpose of subsection 983(10) of the Act, the Canadian entity must disclose, in conjunction with the use of the name or identifying mark of the foreign bank, that the foreign bank is not regulated in Canada as a financial institution, a bank holding company or an insurance holding company.
+
+**4(2)** Subsection (1) does not apply if the foreign bank is an authorized foreign bank.
+
+## Repeal
+
+#### 5
+
+[Repeal]
+
+## Coming into Force
+
+#### 6 — S.C. 2007, c. 6
+
+These Regulations come into force on the day on which section 129 of An Act to amend the law governing financial institutions and to provide for related and consequential matters, being chapter 6, of the Statutes of Canada, 2007, comes into force.
+

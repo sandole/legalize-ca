@@ -1,0 +1,39 @@
+---
+title: Prospectus (Banks and Bank Holding Companies) Regulations
+title_fr: Règlement sur les prospectus (banques et sociétés de portefeuille bancaires)
+id: SOR/2001-412
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2006-11-28
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/2001-412/"
+enabling_authority: BANK ACT
+---
+
+# Prospectus (Banks and Bank Holding Companies) Regulations
+
+## Form and Content
+
+#### 1
+
+[Repealed, SOR/2006-318, s. 5]
+
+## Distribution
+
+#### 2
+
+[Repealed, SOR/2006-318, s. 5]
+
+## Repeal
+
+#### 3
+
+[Repealed, SOR/2006-318, s. 5]
+
+## Coming into Force
+
+#### 4
+
+[Repealed, SOR/2006-318, s. 5]
+

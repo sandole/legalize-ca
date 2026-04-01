@@ -1,0 +1,51 @@
+---
+title: Certain Fees in Respect of the Issuance of Identity and Travel Documents (Haiti) Remission Order
+title_fr: 
+id: SI/2025-120
+type: Regulation
+citation: 
+current_to_date: 2025-12-10
+last_amended_date: 2025-12-05
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SI/2025-120/"
+enabling_authority: FINANCIAL ADMINISTRATION ACT
+---
+
+# Certain Fees in Respect of the Issuance of Identity and Travel Documents (Haiti) Remission Order
+
+#### 1 — Definition of document
+
+In this Order, **document** means any of the following:
+
+- (a) a passport, as defined in section 2 of the Canadian Passport Order;
+
+- (b) a certificate of citizenship, as defined in subsection 2(1) of the Citizenship Act;
+
+- (c) a travel document issued to a permanent resident under subsection 31(3) of the Immigration and Refugee Protection Act;
+
+- (d) an emergency travel document.
+
+#### 2 — Remission
+
+Remission is granted to any person who meets the conditions set out in section 3 of the fees paid or payable set out in any of the following provisions, in respect of a document or the provision of services:
+
+- (a) paragraph 7(c) and items 9, 10 and 14 of the schedule to the Passport and Other Travel Document Services Fees Regulations;
+
+- (b) item 6 of the schedule to the Citizenship Regulations;
+
+- (c) section 4 of the Consular Services Fees Regulations;
+
+- (d) section 315 of the Immigration and Refugee Protection Regulations;
+
+- (e) subsections 296(1), 298(1) and 315.1(1) of the Immigration and Refugee Protection Regulations.
+
+#### 3 — Conditions
+
+**3(1)** Remission of the fees referred to in paragraphs 2(a) to (d) is granted on condition that
+
+- (a) at some time during the period beginning on March 1, 2024 and ending on September 1, 2024, the person, as a Canadian citizen or permanent resident of Canada, was in Haiti and was required to travel on an urgent basis as a result of the deteriorating security situation in Haiti; and
+
+- (b) during the period referred to in (a), the person, or a person acting on their behalf, submitted an application in respect of a document.
+
+**3(2)** Remission of the fees referred to in paragraph 2(e) is granted on condition that the application for a document or provision of services was submitted to the Minister of Citizenship and Immigration by a foreign national who is the family member of a Canadian citizen or permanent resident, and who left Haiti on or after March 1, 2024 and arrived in Canada on or before April 26, 2024.
+

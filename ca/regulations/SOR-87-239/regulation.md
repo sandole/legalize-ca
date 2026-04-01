@@ -1,0 +1,67 @@
+---
+title: St. Marys Paper Inc. Regulations
+title_fr: Règlement sur St. Marys Paper Inc.
+id: SOR/87-239
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2006-03-22
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/87-239/"
+enabling_authority: APPROPRIATION ACT NO. 1, 1980-81APPROPRIATION ACT NO. 4, 1981-82APPROPRIATION ACTS
+---
+
+# St. Marys Paper Inc. Regulations
+
+*Regulations Respecting Insurance of a Loan Made to St. Marys Paper Inc.*
+
+## Short Title
+
+#### 1
+
+These Regulations may be cited as the St. Marys Paper Inc. Regulations.
+
+## Interpretation
+
+#### 2
+
+In these Regulations,
+
+> **Minister** means the Minister of Regional Industrial Expansion; (**ministre**)
+
+> **private lender** means any lender, or its assignee, other than
+
+- (a) the Government of Canada,
+
+- (b) the government of any province of Canada,
+
+- (c) an agency of any government referred to in paragraph (a) or (b) or any company that is effectively controlled by any such government or an agency thereof, or
+
+- (d) a municipal corporation; (**prêteur privé**)
+
+> **St. Marys Paper Inc.** means a company incorporated with that name under the laws of Canada and having its head office in Sault Ste. Marie, Ontario. (**St. Marys Paper Inc.**)
+
+## Insurance
+
+#### 3
+
+Insurance provided by the Minister in respect of a loan made by a private lender to St. Marys Paper Inc. to permit St. Marys Paper Inc. to modernize its facility to manufacture supercalendered paper at Sault Ste. Marie shall be subject to the terms and conditions set out in sections 4 to 7.
+
+## Terms and Conditions
+
+#### 4
+
+The insurance referred to in section 3 shall be for an amount up to 90 per cent of any net loss up to a maximum of 15 million dollars that may result in respect of the loan referred to in that section.
+
+#### 5
+
+A private lender shall pay to the Minister by semi-annual payments in advance a fee of at least one per cent per annum of the amount of insurance in force.
+
+#### 6
+
+Where a private lender has demanded repayment of a loan insured under these Regulations, the amount payable by the Minister shall not exceed an amount equal to the lesser of
+
+- (a) the amount of insurance in force on the date of demand; and
+
+- (b) 90 per cent of the net loss incurred by the private lender up to a maximum of 15 million dollars.
+

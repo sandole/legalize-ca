@@ -1,0 +1,65 @@
+---
+title: CEFTA Rules of Origin for Casual Goods Regulations
+title_fr: Règlement sur les règles d’origine des marchandises occasionnelles (ALÉCA)
+id: SOR/2009-199
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2009-07-01
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/2009-199/"
+enabling_authority: CUSTOMS TARIFF
+---
+
+# CEFTA Rules of Origin for Casual Goods Regulations
+
+## Interpretation
+
+#### 1
+
+In these Regulations, **casual goods** means goods other than goods imported for sale or for an industrial, occupational, commercial or institutional or other like use.
+
+## Casual Goods
+
+#### 2
+
+Casual goods that are acquired in Iceland
+
+- (a) are considered to originate in Iceland and are entitled to the benefit of the Iceland Tariff if
+  - (i) the marking of the goods is in accordance with the marking laws of Iceland and indicates that the goods are the product of Iceland or Canada, or
+  - (ii) the goods do not bear a mark and nothing indicates that the goods are not the product of Iceland or Canada;
+
+- (b) are considered to originate in Norway and are entitled to the benefit of the Norway Tariff if the marking of the goods is in accordance with the marking laws of Iceland and indicates that the goods are the product of Norway; and
+
+- (c) are considered to originate in Switzerland or Liechtenstein and are entitled to the benefit of the Switzerland – Liechtenstein Tariff if the marking of the goods is in accordance with the marking laws of Iceland and indicates that the goods are the product of Switzerland or Liechtenstein.
+
+#### 3
+
+Casual goods that are acquired in Norway
+
+- (a) are considered to originate in Norway and are entitled to the benefit of the Norway Tariff if
+  - (i) the marking of the goods is in accordance with the marking laws of Norway and indicates that the goods are the product of Norway or Canada, or
+  - (ii) the goods do not bear a mark and nothing indicates that the goods are not the product of Norway or Canada;
+
+- (b) are considered to originate in Iceland and are entitled to the benefit of the Iceland Tariff if the marking of the goods is in accordance with the marking laws of Norway and indicates that the goods are the product of Iceland; and
+
+- (c) are considered to originate in Switzerland or Liechtenstein and are entitled to the benefit of the Switzerland – Liechtenstein Tariff if the marking of the goods is in accordance with the marking laws of Norway and indicates that the goods are the product of Switzerland or Liechtenstein.
+
+#### 4
+
+Casual goods that are acquired in Switzerland or Liechtenstein
+
+- (a) are considered to originate in Switzerland or Liechtenstein and are entitled to the benefit of the Switzerland – Liechtenstein Tariff if
+  - (i) the marking of the goods is in accordance with the marking laws of Switzerland or Liechtenstein and indicates that the goods are the product of Switzerland or Liechtenstein or Canada, or
+  - (ii) the goods do not bear a mark and nothing indicates that the goods are not the product of Switzerland or Liechtenstein or Canada;
+
+- (b) are considered to originate in Iceland and are entitled to the benefit of the Iceland Tariff if the marking of the goods is in accordance with the marking laws of Switzerland or Liechtenstein and indicates that the goods are the product of Iceland; and
+
+- (c) are considered to originate in Norway and are entitled to the benefit of the Norway Tariff if the marking of the goods is in accordance with the marking laws of Switzerland or Liechtenstein and indicates that the goods are the product of Norway.
+
+## Coming into Force
+
+#### 5
+
+These Regulations come into force on July 1, 2009, but if they are registered after that day, they come into force on the day they are registered.
+

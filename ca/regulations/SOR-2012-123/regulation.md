@@ -1,0 +1,37 @@
+---
+title: “SeaRose FPSO” Repair or Alteration Remission Order, 2012
+title_fr: Décret de remise concernant la réparation ou la modification du « SeaRose FPSO » (2012)
+id: SOR/2012-123
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2012-06-08
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR/2012-123/"
+enabling_authority: CUSTOMS TARIFF
+---
+
+# “SeaRose FPSO” Repair or Alteration Remission Order, 2012
+
+## Remission
+
+#### 1
+
+Remission is granted to Husky Oil Operations Ltd., Calgary, Alberta, of the customs duties paid or payable under the Customs Tariff in respect of the “SeaRose FPSO” that was returned to Canada after having been exported in 2012 for repair or alteration.
+
+## Conditions
+
+#### 2
+
+The remission is granted on the following conditions:
+
+- (a) the importer files, as requested, all evidence that is required by the Canada Border Services Agency to determine eligibility for remission; and
+
+- (b) a claim for remission is made by the importer to the Minister of Public Safety and Emergency Preparedness within two years after the day on which this Order comes into force.
+
+## Coming into Force
+
+#### 3
+
+This Order comes into force on the day on which it is registered.
+

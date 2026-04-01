@@ -1,0 +1,33 @@
+---
+title: Softwood Lumber Products Charge on Duty Deposit Refunds Remission Order, No. 1
+title_fr: 
+id: SI/2007-13
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2007-02-07
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SI/2007-13/"
+enabling_authority: FINANCIAL ADMINISTRATION ACT
+---
+
+# Softwood Lumber Products Charge on Duty Deposit Refunds Remission Order, No. 1
+
+#### 1 — Definitions
+
+The following definitions apply in this Order.
+
+> **Act** means the Softwood Lumber Products Export Charge Act, 2006. (**Loi**)
+
+> **beneficiaries** means the Coalition for Fair Lumber Imports, the binational industry council established pursuant to the softwood lumber agreement and the meritorious initiatives identified pursuant to Part A of Article XIII of that agreement. (**bénéficiaires**)
+
+> **duty deposit refund** has the same meaning as in subsection 18(1) of the Act. (**remboursement**)
+
+> **softwood lumber agreement** has the same meaning as in subsection 2(1) of the Export and Import Permits Act. (**accord sur le bois d’œuvre**)
+
+> **specified person** has the same meaning as in subsection 18(1) of the Act. (**intéressé**)
+
+#### 2 — Remission
+
+Remission is hereby granted to a specified person of the charge paid or payable by the specified person under section 18 of the Act on the amount of a duty deposit refund and any interest paid or payable in respect of the charge if the person sells their rights to the duty deposit refund by agreement to Her Majesty in right of Canada and Her Majesty in right of Canada pays an amount to beneficiaries on behalf of the specified person under that agreement.
+

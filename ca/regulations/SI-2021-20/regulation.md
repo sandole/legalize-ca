@@ -1,0 +1,37 @@
+---
+title: Certain Fees in Respect of the Issuance of Passports (2017 British Columbia Forest Fires) Remission Order
+title_fr: 
+id: SI/2021-20
+type: Regulation
+citation: 
+current_to_date: 2025-07-24
+last_amended_date: 2021-05-14
+status: in force
+source_url: "https://laws-lois.justice.gc.ca/eng/regulations/SI/2021-20/"
+enabling_authority: FINANCIAL ADMINISTRATION ACT
+---
+
+# Certain Fees in Respect of the Issuance of Passports (2017 British Columbia Forest Fires) Remission Order
+
+#### 1 — Definition of passport
+
+In this Order, passport has the same meaning as in section 2 of the Canadian Passport Order.
+
+#### 2 — Remission
+
+**2(1)** Remission is granted to any person who meets the conditions set out in subsection (2) of fees paid or payable under paragraphs 7(a) to (c) and item 14 of the schedule to the Passport and Other Travel Document Services Fees Regulations or under section 4 of the Consular Services Fees Regulations.
+
+**2(2)** The conditions are the following:
+
+- (a) at some time during the period beginning on July 7 and ending on September 15, 2017, the person was in, or had their residence in, an area affected by a forest fire originating in British Columbia;
+
+- (b) a passport that was issued to that person was, while it was valid, lost, damaged, destroyed or rendered inaccessible as a result of the forest fire referred to in paragraph (a);
+
+- (c) during the period beginning on July 7, 2017, and ending on January 6, 2018, that person, or a person acting on their behalf, made an application for a passport with the same expiry date as the passport referred to in paragraph (b), in accordance with the Canadian Passport Order;
+
+- (d) that person, or the person acting on their behalf, included with the application for a passport a declaration made by that person or the person acting on their behalf that states that the passport was lost, damaged, destroyed or rendered inaccessible as a result of the forest fire referred to in paragraph (a) and
+  - (i) proof that, at the time that the passport was lost, damaged, destroyed or rendered inaccessible, that person was a resident of an area referred to in paragraph (a), or
+  - (ii) a declaration made by that person or the person acting on their behalf that states that, at the time that the passport was lost, damaged, destroyed or rendered inaccessible, that person was in the area referred to in paragraph (a); and
+
+- (e) the fees in question have not been remitted under section 11 of the Passport and Other Travel Document Services Fees Regulations.
+
